@@ -147,10 +147,15 @@ Cost = Energy Consumption × Tariff per Unit
 AppCompatActivity()
 {
 
-private lateinit var power: EditText private lateinit var hours: EditText private lateinit var days: EditText private lateinit var rate: EditText private lateinit var result: TextView private lateinit var calculate: Button
-
-override fun onCreate(savedInstanceState: Bundle?) { super.onCreate(savedInstanceState) setContentView(R.layout.activity_main)
-
+private lateinit var power:
+EditText private lateinit var hours:
+EditText private lateinit var days:
+EditText private lateinit var rate:
+EditText private lateinit var result:
+TextView private lateinit var calculate:
+Button override fun onCreate(savedInstanceState:
+Bundle?) { super.onCreate(savedInstanceState)
+setContentView(R.layout.activity_main)
 power = findViewById(R.id.power)
 hours = findViewById(R.id.hours)
 days = findViewById(R.id.days)
